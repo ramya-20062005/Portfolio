@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aarogiyaramya— Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">AJ</a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <p class="hero__greeting">Hi, I'm</p>
+      <h1 class="hero__name">Aarogiyaramya</h1>
+      <h2 class="hero__title">Aspiring Information Technology Student</h2>
+      <p class="hero__description">
+        <p>
+I am a Information Technology student passionate about building web applications and learning new technologies. 
+I enjoy creating user-friendly and efficient systems.
+</p>
+      </p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__blob"></div>
+      <div class="hero__code-card">
+        <div class="code-card__header">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+        </div>
+        <pre class="code-card__body"><code><span class="kw">const</span> <span class="fn">developer</span> = {
+  name: <span class="str">"Aarogiyaramya"</span>,
+  role: <span class="str">"Aspiring Information Technology Student"</span>,
+  loves: [
+    <span class="str">"clean code"</span>,
+    <span class="str">"great UX"</span>,
+    <span class="str">"coffee ☕"</span>
+  ],
+  available: <span class="bool">true</span>
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section__title">About Me</h2>
+      <div class="about__grid">
+        <div class="about__image-wrap">
+          <div class="about__avatar" aria-label="Profile photo placeholder">AJ</div>
+        </div>
+        <div class="about__text">
+          <p>
+            I am currently pursuing Information Technology and have a strong interest in software development, database management, and Oracle Apex.
+          </p>
+          <p>
+            I have worked on projects involving Oracle APEX, Power BI dashboards, web development using HTML, CSS, JavaScript, and database technologies.I am actively seeking internship to enhance
+            my technical skills.
+          </p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__number">3+</span>
+              <span class="stat__label">Academics Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">1+</span>
+              <span class="stat__label">Technical Skills</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">2027</span>
+              <span class="stat__label">Graduation Year</span>
+            </div>
+          </div>
+          <a href="ramya resume.pdf" class="btn btn--primary" download>Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <h2 class="section__title">Skills</h2>
+      <div class="skills__grid">
+
+        <div class="skill-card">
+          <div class="skill-card__icon">🖥️</div>
+          <h3>Programming</h3>
+          <ul>
+            <li>Python</li>
+            <li>Java</li>
+            <li>JavaScript</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">⚙️</div>
+          <h3>Web development</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">☁️</div>
+          <h3>Database</h3>
+          <ul>
+            <li>MySQL</li>
+            <li>Oracle Database</li>
+            <li>Oracle APEX</li>
+            
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-card__icon">🎨</div>
+          <h3>Analytics</h3>
+          <ul>
+            <li>Power BI</li>
+            <li>Excel</li>
+            <li>Data visualisation</li>
+            <li>Dashboard Development</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <h2 class="section__title">Projects</h2>
+      <div class="projects__grid">
+
+        <article class="project-card">
+          <div class="project-card__header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <span class="project-card__emoji">🛒</span>
+          </div>
+          <div class="project-card__body">
+            <h3>Student Management System</h3>
+            <p>A full-stack e-commerce platform with real-time inventory, Stripe payments, and an admin dashboard.</p>
+            <div class="project-card__tags">
+              <span class="tag">Next.js</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Stripe</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--outline" aria-label="View ShopFlow demo">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" aria-label="View ShopFlow source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__header" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <span class="project-card__emoji">📊</span>
+          </div>
+          <div class="project-card__body">
+            <h3>Student Management System</h3>
+            <p><h3>Student Management System</h3>
+            <p>Built a web-based Student Management System to manage student records, including adding, updating, viewing, and deleting student information using HTML, CSS, JavaScript, Git, and GitHub.</p>
+            <div class="project-card__tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--outline" aria-label="View DataViz Dashboard demo">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" aria-label="View DataViz Dashboard source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__header" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <span class="project-card__emoji">💬</span>
+          </div>
+          <div class="project-card__body">
+            <h3>ChatSpace</h3>
+            <p>A real-time chat app with rooms, direct messages, file sharing, and end-to-end encryption.</p>
+            <div class="project-card__tags">
+              <span class="tag">Socket.io</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--outline" aria-label="View ChatSpace demo">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" aria-label="View ChatSpace source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__header" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+            <span class="project-card__emoji">🤖</span>
+          </div>
+          <div class="project-card__body">
+            <h3>AI Writing Assistant</h3>
+            <p>A browser extension that integrates with OpenAI to help users write, summarize, and edit text anywhere.</p>
+            <div class="project-card__tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">OpenAI API</span>
+              <span class="tag">Chrome Extension</span>
+            </div>
+            <div class="project-card__links">
+              <a href="#" class="btn btn--sm btn--outline" aria-label="View AI Writing Assistant demo">Live Demo</a>
+              <a href="#" class="btn btn--sm btn--ghost" aria-label="View AI Writing Assistant source code">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section__title">Get In Touch</h2>
+      <p class="contact__subtitle">Have a project in mind or just want to say hi? My inbox is always open.</p>
+      <div class="contact__grid">
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+            <span class="form-error" id="nameError" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+            <span class="form-error" id="emailError" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            <span class="form-error" id="messageError" role="alert"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+        <div class="contact__info">
+          <div class="contact__links">
+            <a href="mailto:alex@example.com" class="contact__link">
+              <span class="contact__link-icon">✉️</span>
+              <span>aarogiyaramya.27it@licet.ac.in</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact__link">
+              <span class="contact__link-icon">🐙</span>
+              <span>github.com/aarogiyaramya</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact__link">
+              <span class="contact__link-icon">💼</span>
+              <span>linkedin.com/in/aarogiyaramya</span>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="contact__link">
+              <span class="contact__link-icon">🐦</span>
+              <span>@aarogiyaramya</span>
+            </a>
+          </div>
+          <p class="contact__availability">
+            <span class="availability-dot"></span>
+            Available for new opportunities
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; built by Aarogiyaramya · <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
